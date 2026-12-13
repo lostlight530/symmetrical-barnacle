@@ -10,6 +10,8 @@
 - Applicable source/context entries: 80 (71 inherited exact; 3 changed; 6 added to this register)
 - Canonical December 1–12 dated native/subject files independently matched to the register: 37; Foundation living bilingual theory is inventoried by path, not a synthetic Daily count
 
+**2026-12-13 post-merge correction ([original #1179](https://github.com/lostlight530/welcome-to-github/pull/1179)):** The December 1–12 primary dated record count is **36** (24 Horizon H1/H2 records and 12 Parallax Daily records). The Foundation-specific sentence above does not apply to this repository. The December 9 Parallax correction remains a registered context object, not a 37th primary record.
+
 ## Verified dependency
 - Original Dec13 A1: [#1175](https://github.com/lostlight530/welcome-to-github/pull/1175)
 - Final A1 head `b181295956d2212ad83db9c1eed1e3455427b932` and GitHub original additions 481

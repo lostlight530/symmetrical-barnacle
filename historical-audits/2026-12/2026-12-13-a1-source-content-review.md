@@ -10,6 +10,8 @@
 - Applicable source/context entries: 75 (72 inherited exact; 2 changed; 1 added to this register)
 - Canonical December 1–12 dated native/subject files independently matched to the register: 37; Foundation living bilingual theory is inventoried by path, not a synthetic Daily count
 
+**2026-12-13 post-merge correction ([original #1175](https://github.com/lostlight530/welcome-to-github/pull/1175)):** The December 1–12 primary dated record count is **36** (24 Horizon H1/H2 records and 12 Parallax Daily records). The Foundation-specific sentence above does not apply to this repository. The December 9 Parallax correction remains a registered context object, not a 37th primary record. The December 13 research output is outside A1. The separate native lifecycle [run 49092738862](https://github.com/lostlight530/welcome-to-github/actions/runs/49092738862) had already written its [December 13 artifact](https://github.com/lostlight530/welcome-to-github/blob/83274426839bfca65954e13175875d720af1c7d6/docs/brain/memories/20261213-quantitative-dashboard.md) at the A1 base; it is not Horizon research or a receipt from the four GPT Web schedulers.
+
 ## Verified dependency
 - Dec12 original A2: [#1172](https://github.com/lostlight530/welcome-to-github/pull/1172), merge `39cfcc5ab3bbb95f7937ae03932bc26a03fe574c` and report blob `dbec5d87f4e97773bcdd1a00b2dcd27b66db9e97`
 
