@@ -26,6 +26,14 @@ Current containers may mix old and new dated chunks; their current blob is not a
 No external actor independence, hidden scheduler completion or independent Human Review is inferred
 No new Special/Stage is claimed without its own trigger and execution evidence
 
+## 2026-12-15 maintenance readback: register delta
+
+At maintenance baseline `81bc3391beec4a183f0b5a9b903705c54eb8ba17`, joined the numbered A1 and A2 entries on repository-relative path and re-read each linked Git object. A1: 88 paths; A2: 92 paths. Shared: 88, all equal by blob; removed: 0; changed shared blobs: 0. Of 4 A2-only paths, one is the accepted A1 review dependency (PR #1193); 3 are December 15 production records admitted by the wider window.
+
+The 3 non-A1 additions already existed byte-for-byte at the A1 source cut `bd3104f9a419c3c3de9f5910be810f9ac7004669`; they entered the A2 register because its window includes December 15, not because they were created between the two cuts. The three added Daily records are two Horizon research outputs and one Parallax record. None turns the accepted A1 document into a fourth production output or a verified receiver-side effect.
+
+This is a later structural readback of the two registers, not a replay of the original review. It does not change the original cutoff, scientific disposition, run status, or corpus denominator.
+
 ## Unified per-file source/evidence/relationship register
 ### 1. README.md
 - Fixed source: https://github.com/lostlight530/welcome-to-github/blob/06eb9febf4da8859b37b957d7fca13266e9f7cc7/README.md
