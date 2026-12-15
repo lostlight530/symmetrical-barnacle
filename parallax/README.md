@@ -14,18 +14,18 @@ formal contract 不等于 runtime behavior, test source 不等于 test execution
 
 ## 当前入口
 
-- 最新保留 Daily：[2026-12-14｜调用配对与长度约束](records/2026-12/2026-12-14.md)
-- [12 月月度事实源](records/2026-12.md)：12/01–14 十四份日期化 Daily，月份 OPEN，独立窗口另行核验
+- 最新保留 Daily：[2026-12-15｜异常类型交集与判断顺序](records/2026-12/2026-12-15.md)
+- [12 月月度事实源](records/2026-12.md)：12/01–15 十五份日期化 Daily，月份 OPEN，独立窗口另行核验
 - [W49 派生审查](audits/2026-W49.md)：11/30–12/06 的日期分母，不计入新实验或独立复验
 
 当前指向只表示回读基线中留存，与原文执行和结论分开；其他依据见以下保留的历史入口与计数快照
 
-## 2026-12-14 current structural counts
+## 2026-12-15 current structural counts
 
-- 最新每日归属日期: 2026-12-14
-- 每日专题: 145
-- 当前专题研究批次: 175
-- 当前专题独立执行日期窗口: 140
+- 最新每日归属日期: 2026-12-15
+- 每日专题: 146
+- 当前专题研究批次: 176
+- 当前专题独立执行日期窗口: 141
 
 These are structural artifact/date counts, not independent scientific replications.
 
