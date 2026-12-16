@@ -43,6 +43,9 @@ Publisher: OpenAI SDK maintainers
 Published or Updated Date: 2026-12-15T08:06:30Z (commit timestamp, not a package release)
 Date Checked: 2026-12-16T02:15:13.640Z
 Source Type: fixed implementation
+Evidence Tier: PRIMARY_SOURCE_FOR_CODE_CLAIM
+External Evidence: FIXED_IMPLEMENTATION_ONLY
+Uncertainty: runtime installation, deployment and receiver effects NOT_VERIFIED
 URL: https://github.com/openai/openai-agents-python/blob/80deee41e4bd6c40b640707853f8197756b584bb/examples/a2a/client/reconcile.py
 Confidence: source behavior only
 Limitations: no upstream execution, independent verification or deployment claim
