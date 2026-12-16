@@ -400,3 +400,18 @@
 
 ## Acceptance boundary
 Measure original A2 additions, merge and retention independently. This structural review is not a replay of source experiments or historical scheduler execution.
+
+## Later same-day Native reconciliation — 2026-12-16
+
+The maintainer identifies this as a temporary cloud-stage AS_OF cut, not an execution failure. This is a subsequent documentary review after original A2 #1198 merged, not evidence that its earlier AS_OF cut already included later Native production. Original A1/A2 additions, delivery and cutoff are unchanged. The inherited register above remains frozen at its stated revision; the following delta extends current coverage without backdating original execution.
+
+Reconciliation base main: `d8f6053d56e0508864a7ea987ecf7630849d0596`
+
+| Later owner | Original Native PR | Final Git blob at reconciliation base | Disposition |
+| --- | --- | --- | --- |
+| [horizon-cortex/2026-12-16-H2-horizon-orient.md](https://github.com/lostlight530/welcome-to-github/blob/d8f6053d56e0508864a7ea987ecf7630849d0596/horizon-cortex/2026-12-16-H2-horizon-orient.md) | #1200 | `2b1c1b09a44b3866957a7885032475b23e5eb0c8` | LATER_PRODUCTION_ADMITTED |
+| [horizon-cortex/2026-12-16-H1-signal-observe.md](https://github.com/lostlight530/welcome-to-github/blob/d8f6053d56e0508864a7ea987ecf7630849d0596/horizon-cortex/2026-12-16-H1-signal-observe.md) | #1199 | `3c01cdbc0f74e3000da0fa812d91b85065db3527` | LATER_PRODUCTION_ADMITTED |
+
+Source-only cancellation/reconciliation analysis; outcome_unknown and receiver effects remain separate. H2 records original same-day H1 merge and fresh read. No host adoption or upstream execution was established.
+
+Source bodies, original PR final heads and configured check results were reread separately. Git retention and structural checks do not establish external truth. W50 and D14 remain their prior closed-window reviews; W51 and December remain OPEN. Any punctuation-only successor changes blob identity but not these scientific boundaries.

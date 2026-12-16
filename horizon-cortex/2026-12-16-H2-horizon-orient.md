@@ -53,7 +53,7 @@ Remaining Uncertainty: installed runtime, host adoption and effect unverified
 
 用原任务身份做只读对账；若对账失败，保留 outcome_unknown，不让失败的查询推出原操作未生效
 
-[A2A CancelTask 和 GetTask 规范](https://a2a-protocol.org/latest/specification/)将取消作为尝试，可因不可取消或任务不可见而失败；GetTask 返回任务当前状态，不审计外部副作用。规范与实现是不同证据角色，不是两次执行
+[A2A CancelTask 和 GetTask 规范](https://a2a-protocol.org/latest/specification/)将取消作为尝试，可因不可取消或任务不可见而失败；GetTask 返回任务当前状态，不审计外部副作用.规范与实现是不同证据角色，不是两次执行
 
 ## Local Applicability
 
