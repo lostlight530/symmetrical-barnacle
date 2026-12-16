@@ -338,16 +338,16 @@
     "bytedance/deer-flow": {
       "documents": {
         "CHANGELOG.md": {
-          "blob_sha": "0eee403db54d78f47f752750b2713c288cbd5c02",
-          "commit_sha": "da57678ad5d70705060a577de193f5e92a0b3f22",
-          "content_hash": "06721feeeea44c28355846e9a88b6e50290de059895a8c5a4c24734e62fc3073",
+          "blob_sha": "2c4029491190e99413b615ba8c75709d8c2b85b8",
+          "commit_sha": "9a6a6089b1b911595edbb06b3809a07440abde27",
+          "content_hash": "457c4c7b4e98da016acf7c945d91f0c29b79d5204b59e302e0ae1e3597cff936",
           "entity_id": "external_doc_bytedance_deer_flow_changelog_md",
-          "observed_blob_sha": "0eee403db54d78f47f752750b2713c288cbd5c02",
-          "observed_commit_sha": "da57678ad5d70705060a577de193f5e92a0b3f22",
-          "observed_tree_sha": "5d84c02102c4c4b724ae1e1da504ae72d01be830",
-          "output": "current/complex-agent-systems/bytedance_deer_flow/CHANGELOG.md__0eee403db54d__da57678ad5d7.md",
-          "sha": "0eee403db54d78f47f752750b2713c288cbd5c02",
-          "tree_sha": "5d84c02102c4c4b724ae1e1da504ae72d01be830"
+          "observed_blob_sha": "2c4029491190e99413b615ba8c75709d8c2b85b8",
+          "observed_commit_sha": "9a6a6089b1b911595edbb06b3809a07440abde27",
+          "observed_tree_sha": "b117eddc9ba2aee99c595f48f7223f2d48c9858d",
+          "output": "current/complex-agent-systems/bytedance_deer_flow/CHANGELOG.md__2c4029491190__9a6a6089b1b9.md",
+          "sha": "2c4029491190e99413b615ba8c75709d8c2b85b8",
+          "tree_sha": "b117eddc9ba2aee99c595f48f7223f2d48c9858d"
         },
         "README.md": {
           "blob_sha": "d50e7e0fbf52bfd21257540de12c032f49c983b1",
@@ -362,7 +362,7 @@
           "tree_sha": "23b07c2742f1639159752385add52021e8e69e24"
         }
       },
-      "last_checked_at": "2026-12-13T09:28:14.772902+00:00"
+      "last_checked_at": "2026-12-16T09:42:56.338576+00:00"
     },
     "coze-dev/coze-studio": {
       "documents": {
