@@ -1,3 +1,13 @@
+- 每日专题: 148
+- 当前专题研究批次: 178
+- 当前专题独立执行日期窗口: 143
+
+# Current retained view — 2026-12-17 AS_OF
+
+- [Latest Daily](records/2026-12/2026-12-17.md)
+- 17 December dated Daily files; one same-author shared local call today, not independent verification
+- December OPEN; no CASE, NOTES or finding promotion; historical snapshots below retain their cuts
+
 # Parallax
 
 Parallax 是长期自主系统的 evidence identity、判断稳定性与反例边界研究系统
@@ -22,7 +32,7 @@ formal contract 不等于 runtime behavior, test source 不等于 test execution
 
 ## 2026-12-16 December structural counts
 
-- 最新每日归属日期: 2026-12-16
+- 最新每日归属日期: 2026-12-17
 - 本月日期化 Daily 文件: 16（原 main 15，当前变化 +1）
 - 全史原口径计数本轮未重算，不将文件数替代独立执行窗口
 
