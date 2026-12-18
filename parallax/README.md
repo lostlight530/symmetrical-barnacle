@@ -1,8 +1,14 @@
-- 每日专题: 148
-- 当前专题研究批次: 178
-- 当前专题独立执行日期窗口: 143
+- 每日专题: 149
+- 当前专题研究批次: 179
+- 当前专题独立执行日期窗口: 144
 
-# Current retained view — 2026-12-17 AS_OF
+# Current retained view — 2026-12-18 AS_OF
+
+- [Latest Daily](records/2026-12/2026-12-18.md)
+- 18 December dated records, structurally; the Dec18 bounded run is not independent verification
+- December OPEN; no CASE, NOTES or finding promotion
+
+## Prior retained view — 2026-12-17 AS_OF
 
 - [Latest Daily](records/2026-12/2026-12-17.md)
 - 17 December dated Daily files; one same-author shared local call today, not independent verification
@@ -32,7 +38,7 @@ formal contract 不等于 runtime behavior, test source 不等于 test execution
 
 ## 2026-12-16 December structural counts
 
-- 最新每日归属日期: 2026-12-17
+- 最新每日归属日期: 2026-12-18
 - 本月日期化 Daily 文件: 16（原 main 15，当前变化 +1）
 - 全史原口径计数本轮未重算，不将文件数替代独立执行窗口
 
