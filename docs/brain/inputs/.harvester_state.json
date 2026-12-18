@@ -140,28 +140,28 @@
           "tree_sha": "9396aa5ef43004af27365c45a911a3e48ae771ed"
         },
         "docs/en/reference/kimi-acp.md": {
-          "blob_sha": "ca1113990f4334996d0c4265ed05aa9b42b8ae94",
-          "commit_sha": "e53db4ee83a04e7856c573af100abb1fe87153fa",
-          "content_hash": "ec9c5083ade9f8f93bd6e7b1eace0ed5d1c747133274d62b8b326ea6ab633689",
+          "blob_sha": "51d3e7231cc104f0408a5ff3289c648832400312",
+          "commit_sha": "de6c33abfcffe091e94046c5ea673990e67427a2",
+          "content_hash": "1f2d2df885c759369615cec9668e50ce733d89b78ed2fc09820ae943e3ad5683",
           "entity_id": "external_doc_moonshotai_kimi_code_docs_en_reference_kimi_acp_md",
-          "observed_blob_sha": "ca1113990f4334996d0c4265ed05aa9b42b8ae94",
-          "observed_commit_sha": "e53db4ee83a04e7856c573af100abb1fe87153fa",
-          "observed_tree_sha": "230be138f14dcaea0e7803187cfbe0e2e0e5c28c",
-          "output": "current/complex-agent-systems/moonshotai_kimi_code/docs__en__reference__kimi-acp.md__ca1113990f43__e53db4ee83a0.md",
-          "sha": "ca1113990f4334996d0c4265ed05aa9b42b8ae94",
-          "tree_sha": "230be138f14dcaea0e7803187cfbe0e2e0e5c28c"
+          "observed_blob_sha": "51d3e7231cc104f0408a5ff3289c648832400312",
+          "observed_commit_sha": "de6c33abfcffe091e94046c5ea673990e67427a2",
+          "observed_tree_sha": "fedc80947bd714a66ec880064fc047d84ec58682",
+          "output": "current/complex-agent-systems/moonshotai_kimi_code/docs__en__reference__kimi-acp.md__51d3e7231cc1__de6c33abfcff.md",
+          "sha": "51d3e7231cc104f0408a5ff3289c648832400312",
+          "tree_sha": "fedc80947bd714a66ec880064fc047d84ec58682"
         },
         "docs/en/reference/tools.md": {
-          "blob_sha": "7bb01964cc4401fa0a1951f7634ebad218bc0595",
-          "commit_sha": "e53db4ee83a04e7856c573af100abb1fe87153fa",
-          "content_hash": "58ff00963fc3125ae007d64047beba037a35e345711a6db10768565251c78a85",
+          "blob_sha": "117c772c234fe28f42110379222de11cd2c45fb9",
+          "commit_sha": "de6c33abfcffe091e94046c5ea673990e67427a2",
+          "content_hash": "28b223016a6e7ccaf7b1800aafe418df6e420176af421d1303072a32659b52f5",
           "entity_id": "external_doc_moonshotai_kimi_code_docs_en_reference_tools_md",
-          "observed_blob_sha": "7bb01964cc4401fa0a1951f7634ebad218bc0595",
-          "observed_commit_sha": "e53db4ee83a04e7856c573af100abb1fe87153fa",
-          "observed_tree_sha": "230be138f14dcaea0e7803187cfbe0e2e0e5c28c",
-          "output": "current/complex-agent-systems/moonshotai_kimi_code/docs__en__reference__tools.md__7bb01964cc44__e53db4ee83a0.md",
-          "sha": "7bb01964cc4401fa0a1951f7634ebad218bc0595",
-          "tree_sha": "230be138f14dcaea0e7803187cfbe0e2e0e5c28c"
+          "observed_blob_sha": "117c772c234fe28f42110379222de11cd2c45fb9",
+          "observed_commit_sha": "de6c33abfcffe091e94046c5ea673990e67427a2",
+          "observed_tree_sha": "fedc80947bd714a66ec880064fc047d84ec58682",
+          "output": "current/complex-agent-systems/moonshotai_kimi_code/docs__en__reference__tools.md__117c772c234f__de6c33abfcff.md",
+          "sha": "117c772c234fe28f42110379222de11cd2c45fb9",
+          "tree_sha": "fedc80947bd714a66ec880064fc047d84ec58682"
         },
         "docs/en/release-notes/changelog.md": {
           "blob_sha": "dd4932eea9a6dc0778366f232b06907f9a3b0838",
@@ -176,7 +176,7 @@
           "tree_sha": "6493c310c35f72e69f00e689b0a6b2eebfddc976"
         }
       },
-      "last_checked_at": "2026-12-17T02:04:31.447177+00:00"
+      "last_checked_at": "2026-12-18T01:15:54.704310+00:00"
     },
     "NousResearch/hermes-agent": {
       "documents": {
