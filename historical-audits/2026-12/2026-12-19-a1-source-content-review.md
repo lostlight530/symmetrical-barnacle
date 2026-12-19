@@ -162,4 +162,3 @@
 - Git tree and source identity checks were executed for this cut. Exact inherited paths are not represented as newly repeated experiments or new provider calls
 - This is a bounded source audit. CI, merge and retained file identity need their own exact-head and fresh-main receipts; human approval is not independent scientific replication
 - No historical inputs, workflow schedules, releases, host runtime, or research results modified. W51 and December retain OPEN state
-

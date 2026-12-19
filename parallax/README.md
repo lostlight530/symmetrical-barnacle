@@ -18,7 +18,7 @@
 ## Prior retained view — 2026-12-17 AS_OF
 
 - [Latest Daily](records/2026-12/2026-12-17.md)
-- 17 December dated Daily files; one same-author shared local call today, not independent verification
+- 17 December dated Daily files; one same-author shared local call on Dec17, not independent verification
 - December OPEN; no CASE, NOTES or finding promotion; historical snapshots below retain their cuts
 
 # Parallax
