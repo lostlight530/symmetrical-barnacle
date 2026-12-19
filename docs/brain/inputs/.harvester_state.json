@@ -210,19 +210,19 @@
           "tree_sha": "167cbf21536568aa81d5a77f5501cde416ce1785"
         },
         "README.md": {
-          "blob_sha": "bae2ad91476706138bb927f3207d627cda42864c",
-          "commit_sha": "720355c9b4bab9f5b9ffad5f133d886819f193c8",
-          "content_hash": "a05984bb87d827179dec1a1291d3fd47385cd89d8790f21771eab5e4d275dacc",
+          "blob_sha": "12a403e4acfd1ad49de8f55828b46b58d7ca063b",
+          "commit_sha": "af4f0df1ebeea27be15b126553c084123a3327a6",
+          "content_hash": "cc2f97b9eea52282e2a914d89f73b87e2d641cfcab859ebefd95fcfcb853c3e5",
           "entity_id": "external_doc_openhands_openhands_readme_md",
-          "observed_blob_sha": "bae2ad91476706138bb927f3207d627cda42864c",
-          "observed_commit_sha": "720355c9b4bab9f5b9ffad5f133d886819f193c8",
-          "observed_tree_sha": "f0c51a3d80700fa099987c58f99777f59a2185a4",
-          "output": "current/complex-agent-systems/openhands_openhands/README.md__bae2ad914767__720355c9b4ba.md",
-          "sha": "bae2ad91476706138bb927f3207d627cda42864c",
-          "tree_sha": "f0c51a3d80700fa099987c58f99777f59a2185a4"
+          "observed_blob_sha": "12a403e4acfd1ad49de8f55828b46b58d7ca063b",
+          "observed_commit_sha": "af4f0df1ebeea27be15b126553c084123a3327a6",
+          "observed_tree_sha": "9268819d11d148c293ad094dc65ace421b37cd80",
+          "output": "current/complex-agent-systems/openhands_openhands/README.md__12a403e4acfd__af4f0df1ebee.md",
+          "sha": "12a403e4acfd1ad49de8f55828b46b58d7ca063b",
+          "tree_sha": "9268819d11d148c293ad094dc65ace421b37cd80"
         }
       },
-      "last_checked_at": "2026-12-13T09:28:00.498493+00:00"
+      "last_checked_at": "2026-12-19T01:02:29.951677+00:00"
     },
     "agentuniverse-ai/agentUniverse": {
       "documents": {
