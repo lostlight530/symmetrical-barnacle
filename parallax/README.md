@@ -1,9 +1,15 @@
-- 每日专题: 149
-- 当前专题研究批次: 179
-- 当前专题独立执行日期窗口: 144
-- 最新每日归属日期: 2026-12-18
+- 每日专题: 150
+- 当前专题研究批次: 180
+- 当前专题独立执行日期窗口: 145
+- 最新每日归属日期: 2026-12-19
 
-# Current retained view — 2026-12-18 AS_OF
+# Current retained view — 2026-12-19 AS_OF
+
+- [Latest Daily](records/2026-12/2026-12-19.md)
+- 19 December dated records, structurally; one bounded SQLite run today, no independent revalidation
+- December OPEN; no CASE, NOTES or finding promotion
+
+## Prior retained view — 2026-12-18 AS_OF
 
 - [Latest Daily](records/2026-12/2026-12-18.md)
 - 18 December dated records, structurally; the Dec18 bounded run is not independent verification
@@ -31,8 +37,8 @@ formal contract 不等于 runtime behavior, test source 不等于 test execution
 
 ## 当前入口
 
-- 最新保留 Daily：[2026-12-18｜保留指令不等于当时适用或实际采用](records/2026-12/2026-12-18.md)
-- [12 月月度事实源](records/2026-12.md)：12/01–18 十八份日期化 Daily，月份 OPEN，独立窗口另行核验
+- 最新保留 Daily：[2026-12-19｜提交成功与既有读快照解耦](records/2026-12/2026-12-19.md)
+- [12 月月度事实源](records/2026-12.md)：12/01–19 十九份日期化 Daily，月份 OPEN，独立窗口另行核验
 - [W49 派生审查](audits/2026-W49.md)：11/30–12/06 的日期分母，不计入新实验或独立复验
 
 当前指向只表示回读基线中留存，与原文执行和结论分开；其他依据见以下保留的历史入口与计数快照
