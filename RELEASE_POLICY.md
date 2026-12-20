@@ -68,9 +68,9 @@ Use the version DOI for this exact checkpoint and the concept DOI for the softwa
 - Keep later findings and corrections in new dated records so the archived checkpoint remains recoverable.
 
 
-## Latest archived checkpoint — 2026-11-10
+## Archived checkpoint — 2026-11-10
 
-The latest archived repository snapshot is `v2026.11-ten-day-evidence-checkpoint`.
+The November 10 archived repository snapshot is `v2026.11-ten-day-evidence-checkpoint`. See [current GitHub Releases](https://github.com/lostlight530/welcome-to-github/releases) for newer tags; the GitHub release list does not by itself verify a Zenodo archive or version DOI.
 
 - GitHub Release: [v2026.11-ten-day-evidence-checkpoint](https://github.com/lostlight530/welcome-to-github/releases/tag/v2026.11-ten-day-evidence-checkpoint)
 - GitHub release published: `2026-11-10T14:40:19Z`
