@@ -140,16 +140,16 @@
           "tree_sha": "9396aa5ef43004af27365c45a911a3e48ae771ed"
         },
         "docs/en/reference/kimi-acp.md": {
-          "blob_sha": "51d3e7231cc104f0408a5ff3289c648832400312",
-          "commit_sha": "de6c33abfcffe091e94046c5ea673990e67427a2",
-          "content_hash": "1f2d2df885c759369615cec9668e50ce733d89b78ed2fc09820ae943e3ad5683",
+          "blob_sha": "64337850de224d5d66382e8a388b8eb36d4a8764",
+          "commit_sha": "d8710445fcffdfe1d60bd741935881bdb01f829e",
+          "content_hash": "aac2925e8d3474fa782d696b54718d46416bdad90cf5ae89f20d133218931536",
           "entity_id": "external_doc_moonshotai_kimi_code_docs_en_reference_kimi_acp_md",
-          "observed_blob_sha": "51d3e7231cc104f0408a5ff3289c648832400312",
-          "observed_commit_sha": "de6c33abfcffe091e94046c5ea673990e67427a2",
-          "observed_tree_sha": "fedc80947bd714a66ec880064fc047d84ec58682",
-          "output": "current/complex-agent-systems/moonshotai_kimi_code/docs__en__reference__kimi-acp.md__51d3e7231cc1__de6c33abfcff.md",
-          "sha": "51d3e7231cc104f0408a5ff3289c648832400312",
-          "tree_sha": "fedc80947bd714a66ec880064fc047d84ec58682"
+          "observed_blob_sha": "64337850de224d5d66382e8a388b8eb36d4a8764",
+          "observed_commit_sha": "d8710445fcffdfe1d60bd741935881bdb01f829e",
+          "observed_tree_sha": "2368c4ae67c3141a62a9517fd9537281e134bd52",
+          "output": "current/complex-agent-systems/moonshotai_kimi_code/docs__en__reference__kimi-acp.md__64337850de22__d8710445fcff.md",
+          "sha": "64337850de224d5d66382e8a388b8eb36d4a8764",
+          "tree_sha": "2368c4ae67c3141a62a9517fd9537281e134bd52"
         },
         "docs/en/reference/tools.md": {
           "blob_sha": "117c772c234fe28f42110379222de11cd2c45fb9",
@@ -176,7 +176,7 @@
           "tree_sha": "6493c310c35f72e69f00e689b0a6b2eebfddc976"
         }
       },
-      "last_checked_at": "2026-12-18T01:15:54.704310+00:00"
+      "last_checked_at": "2026-12-20T00:31:48.283367+00:00"
     },
     "NousResearch/hermes-agent": {
       "documents": {
