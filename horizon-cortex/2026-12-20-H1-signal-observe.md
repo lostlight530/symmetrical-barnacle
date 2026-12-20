@@ -49,7 +49,7 @@ Confidence: 只覆盖默认任务创建与浅复制语义
 Limitations: 未运行第三方 Agent、进程隔离或外部持久化
 
 ## RAW_SIGNAL_LOG
-CPython 3.12.16 单循环，子任务在 Event 后读取 ContextVar。创建任务后，父任务改绑标量，并在旧列表追加元素再将父绑定改为新列表。子任务读到旧标量 parent-0、旧列表的新增元素 shared-mutation；子任务重绑标量后，父任务仍是 parent-1，仍指向新列表。三条断言通过
+CPython 3.12.16 单循环，子任务在 Event 后读取 ContextVar. 创建任务后，父任务改绑标量，并在旧列表追加元素再将父绑定改为新列表. 子任务读到旧标量 parent-0、旧列表的新增元素 shared-mutation；子任务重绑标量后，父任务仍是 parent-1，仍指向新列表. 三条断言通过
 
 ## FAILURE_AND_COUNTEREVIDENCE
 隔离 ContextVar 绑定不等于冻结可变引用；这个反例只覆盖浅复制与明确定序，不是安全沙箱或持久检查点证据
