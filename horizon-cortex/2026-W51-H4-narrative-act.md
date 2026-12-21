@@ -32,7 +32,7 @@ Action Scope: DOCUMENT_ONLY_NEXT_CHECK_DESIGN
 
 ## NEXT_WEEK_OPERATING_NOTES
 
-接续 [同周 H3 的 14 个逐文件输入记录](2026-W51-H3-position-decide.md)，不增加独立来源，不假定这份 Draft 已合并。原失败与未测层保留。本周可实证行动是完成证据合成，以及把复验目标写成下面三个可失败的条件，不是执行了未运行的系统改动
+接续 [同周 H3 的 14 个逐文件输入记录](2026-W51-H3-position-decide.md)，不增加独立来源，不假定这份 Draft 已合并. 原失败与未测层保留. 本周可实证行动是完成证据合成，以及把复验目标写成下面三个可失败的条件，不是执行了未运行的系统改动
 
 | 下次观察 | 可区分的判据 | 反证或停止条件 |
 | --- | --- | --- |
@@ -40,7 +40,7 @@ Action Scope: DOCUMENT_ONLY_NEXT_CHECK_DESIGN
 | 状态保存与真实下游接受 | 固定输入与目标版本，独立接收回执及再次读取 | 有日志/检查点但没有对应效果，结果 UNKNOWN |
 | 定序、恢复与反例 | 复用同一只读夹具时保留阴性对照和 scope | 缺少覆盖、授权或执行者身份时停止外推 |
 
-仓库宿主、调度、生产许可、重放权限未修改；未运行生产回放、独立第三方复验或月度关闭。验收以实际 PR、维护者审阅和后续 main 读取为准
+仓库宿主、调度、生产许可、重放权限未修改；未运行生产回放、独立第三方复验或月度关闭. 验收以实际 PR、维护者审阅和后续 main 读取为准
 
 ## ACTION_LIMITS
 
@@ -52,3 +52,9 @@ Static Doctrine Change NO: YES
 ## BOUNDARY_CHECK
 
 Boundary Violation: NO
+
+## 2026-12-21 — 后续依赖复核与当前解释
+
+原执行读取的是同一未合并候选分支，未满足“上游先合并再读取”的依赖闸门，记为 ORIGINAL_DEPENDENCY_NOT_MET；本次不回填原执行成功，不把同时合并视为当时依赖已满足
+
+后续文档复核读取 [上游固定正文](https://github.com/lostlight530/welcome-to-github/blob/71540e31c6373b4a90ea5f5ed399ea8420034f9b/horizon-cortex/2026-W51-H3-position-decide.md)，blob `1f6a4105deefdb7c30e09ddff19e82109f851871`；[原始交付 #1231](https://github.com/lostlight530/welcome-to-github/pull/1231) 已合并，仅证明后续可见性，不改变原执行顺序。本节是后续解释校正，不是重跑原实验、原生任务成功或新增独立来源；原有受控模型和未验证边界保持不变

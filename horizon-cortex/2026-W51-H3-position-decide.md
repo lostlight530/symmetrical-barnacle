@@ -25,7 +25,7 @@ Decision Evidence Basis: READ_ONLY_DAILY_SOURCE_SYNTHESIS
 
 ## WEEKLY_SIGNAL_SYNTHESIS
 
-按 [Horizon 证据政策](EVIDENCE_POLICY.md) 从周一到周日的 7 个闭合日期原样复核 14/14 个固定路径，以下是存档自报原始执行状态；完整路径覆盖不意味着运行复现、外部验证或生产认可。没有把同一日 Observe 与 Orient 计为独立来源，也不把一天内的两条记录写成两个事故
+按 [Horizon 证据政策](EVIDENCE_POLICY.md) 从周一到周日的 7 个闭合日期原样复核 14/14 个固定路径，以下是存档自报原始执行状态；完整路径覆盖不意味着运行复现、外部验证或生产认可. 没有把同一日 Observe 与 Orient 计为独立来源，也不把一天内的两条记录写成两个事故
 
 | 日期、任务与原始结论主题 | Git Blob | 原执行字段（历史自报独立保存） |
 |---|---|---|
@@ -44,13 +44,13 @@ Decision Evidence Basis: READ_ONLY_DAILY_SOURCE_SYNTHESIS
 | [H1 — 2026-12-20 / 上下文副本与对象隔离分开验证](https://github.com/lostlight530/welcome-to-github/blob/824a60d52e5aad56539df8125a99435c95614416/horizon-cortex/2026-12-20-H1-signal-observe.md) | `4f6b50d4c3806c3b6daadfbb206941236671a3c4` | BOUNDED_LOCAL_CONTROL_EXECUTED |
 | [H2 — 2026-12-20 / 隔离载荷并不等于持久保存](https://github.com/lostlight530/welcome-to-github/blob/824a60d52e5aad56539df8125a99435c95614416/horizon-cortex/2026-12-20-H2-horizon-orient.md) | `21dada8602ae211f37d91d9ede4466f4ac537c00` | DOCUMENT_REVIEW_AND_LOCAL_COUNTERCONTROL_EXECUTED |
 
-各原执行标签的读取计数：BOUNDED_SOURCE_REVIEW_EXECUTED=7；BOUNDED_ORIENTATION_REVIEW_EXECUTED=1；BOUNDED_STATIC_REVIEW_EXECUTED=2；DOCUMENT_REVIEW_AND_IN_MEMORY_CHECK_EXECUTED=2；BOUNDED_LOCAL_CONTROL_EXECUTED=1；DOCUMENT_REVIEW_AND_LOCAL_COUNTERCONTROL_EXECUTED=1。这些只是记录类型分布；不用于推导现实频率、部署覆盖或可信度
+各原执行标签的读取计数：BOUNDED_SOURCE_REVIEW_EXECUTED=7；BOUNDED_ORIENTATION_REVIEW_EXECUTED=1；BOUNDED_STATIC_REVIEW_EXECUTED=2；DOCUMENT_REVIEW_AND_IN_MEMORY_CHECK_EXECUTED=2；BOUNDED_LOCAL_CONTROL_EXECUTED=1；DOCUMENT_REVIEW_AND_LOCAL_COUNTERCONTROL_EXECUTED=1. 这些只是记录类型分布；不用于推导现实频率、部署覆盖或可信度
 
 ## 本轮判断与反证
 
-Dec14 的调用配对与上下文预算是两个约束；Dec15–17 区分取消来源、接收确认和清理；Dec18–20 的账本、待写与隔离控制说明消息、检查点与持久效果的证据不共享同一身份。
+Dec14 的调用配对与上下文预算是两个约束；Dec15–17 区分取消来源、接收确认和清理；Dec18–20 的账本、待写与隔离控制说明消息、检查点与持久效果的证据不共享同一身份. 
 
-若只有某次回调/回复、释放尝试或临时数据，却无可核验的目标对象历史和精确尝试回执，仍不能断言最终效果。外部系统真实覆盖、故障率、生产部署和独立复现为 UNKNOWN 或 NOT_TESTED。Horizon 判断不等于宿主治理或自动推广。本轮独立周合成不追写 Daily 状态，December OPEN / month close NOT_DUE。
+若只有某次回调/回复、释放尝试或临时数据，却无可核验的目标对象历史和精确尝试回执，仍不能断言最终效果. 外部系统真实覆盖、故障率、生产部署和独立复现为 UNKNOWN 或 NOT_TESTED. Horizon 判断不等于宿主治理或自动推广. 本轮独立周合成不追写 Daily 状态，December OPEN / month close NOT_DUE. 
 
 ## DECISION_SET
 

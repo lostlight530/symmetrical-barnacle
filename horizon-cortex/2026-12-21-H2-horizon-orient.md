@@ -30,7 +30,7 @@ Signal Class: BOUNDED_CALLBACK_CONTEXT_AND_RECEIPT_BOUNDARY
 
 只继承 [同日 H1](2026-12-21-H1-signal-observe.md) 已观察的 CPython 回调上下文，不重复计源，不把本候选当作已合并上游；H2_RESTATEMENT_DOES_NOT_UPGRADE_H1_EVIDENCE
 
-在 2026-12-21T04:01:12.343Z 实跑单次 JavaScript 抽象控制：两条候选回调分别带 scope-a 和 scope-b，目标统一标为 record:2:run-17。两条候选截至截点均无效果回执（2 条上下文路由，0 条 receipt）。断言验证这三项。该模型不是对 CPython 的第二次复现，不实现或测试宿主运行时
+在 2026-12-21T04:01:12.343Z 实跑单次 JavaScript 抽象控制：两条候选回调分别带 scope-a 和 scope-b，目标统一标为 record:2:run-17. 两条候选截至截点均无效果回执（2 条上下文路由，0 条 receipt）. 断言验证这三项. 该模型不是对 CPython 的第二次复现，不实现或测试宿主运行时
 
 ## NO_DECISION_SECTION
 
@@ -46,3 +46,9 @@ Signal Class: BOUNDED_CALLBACK_CONTEXT_AND_RECEIPT_BOUNDARY
 
 Boundary Violation: NO
 不新增宿主动作、调度、权限或生产写入，不声称独立复验
+
+## 2026-12-21 — 后续依赖复核与当前解释
+
+原执行读取的是同一未合并候选分支，未满足“上游先合并再读取”的依赖闸门，记为 ORIGINAL_DEPENDENCY_NOT_MET；本次不回填原执行成功，不把同时合并视为当时依赖已满足
+
+后续文档复核读取 [上游固定正文](https://github.com/lostlight530/welcome-to-github/blob/71540e31c6373b4a90ea5f5ed399ea8420034f9b/horizon-cortex/2026-12-21-H1-signal-observe.md)，blob `f9d2799ab7926c6afff841b656153b537c712159`；[原始交付 #1229](https://github.com/lostlight530/welcome-to-github/pull/1229) 已合并，仅证明后续可见性，不改变原执行顺序。本节是后续解释校正，不是重跑原实验、原生任务成功或新增独立来源；原有受控模型和未验证边界保持不变
