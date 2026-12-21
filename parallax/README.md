@@ -1,9 +1,14 @@
 - 每日专题: 151
 - 当前专题研究批次: 181
 - 当前专题独立执行日期窗口: 146
-- 最新每日归属日期: 2026-12-20
+- 最新每日归属日期: 2026-12-21
 
-# Current retained view — 2026-12-20 AS_OF
+# Current retained view — 2026-12-21 AS_OF
+
+- [Latest Daily](records/2026-12/2026-12-21.md) — 对象代际更替后，主键与修订号可能重用
+- 21 dated December records in this candidate; one bounded SQLite control today, neither independent replication nor natural-month close
+
+# Prior retained view — 2026-12-20 AS_OF
 
 - [Latest Daily](records/2026-12/2026-12-20.md)
 - 20 dated December records in this tree; Dec20 contains one bounded SQLite run, not independent revalidation
