@@ -35,7 +35,7 @@ The GitHub repository remains the current entry point. The yearbook is an attach
 
 ## Public Research and Software Map
 
-| Repository | Public role | Software-family concept DOI | Latest GitHub release / verified version DOI |
+| Repository | Public role | Software-family concept DOI | Archived GitHub release / recorded version DOI |
 |---|---|---|---|
 | [welcome-to-github](https://github.com/lostlight530/welcome-to-github) | Personal portal, edge-first research entry point, and deterministic knowledge-lifecycle host | [10.5281/zenodo.22790907](https://doi.org/10.5281/zenodo.22790907) | [v2026.11-ten-day-evidence-checkpoint](https://github.com/lostlight530/welcome-to-github/releases/tag/v2026.11-ten-day-evidence-checkpoint) · [Version DOI](https://doi.org/10.5281/zenodo.24112453) |
 | [zero-entropy-lab](https://github.com/lostlight530/zero-entropy-lab) | Reliability-oriented agent research, memory/state experiments, and evidence-preserving engineering | [10.5281/zenodo.22791081](https://doi.org/10.5281/zenodo.22791081) | [v2026.11-ten-day-evidence-checkpoint](https://github.com/lostlight530/zero-entropy-lab/releases/tag/v2026.11-ten-day-evidence-checkpoint) · [Version DOI](https://doi.org/10.5281/zenodo.24112455) |
