@@ -1,9 +1,14 @@
-- 每日专题: 151
-- 当前专题研究批次: 181
-- 当前专题独立执行日期窗口: 146
-- 最新每日归属日期: 2026-12-20
+- 每日专题: 152
+- 当前专题研究批次: 182
+- 当前专题独立执行日期窗口: 147
+- 最新每日归属日期: 2026-12-21
 
-# Current retained view — 2026-12-20 AS_OF
+# Current retained view — 2026-12-21 AS_OF
+
+- [Latest Daily](records/2026-12/2026-12-21.md) — 对象代际更替后，主键与修订号可能重用
+- 21 dated December records in this candidate; one bounded SQLite control today, neither independent replication nor natural-month close
+
+# Prior retained view — 2026-12-20 AS_OF
 
 - [Latest Daily](records/2026-12/2026-12-20.md)
 - 20 dated December records in this tree; Dec20 contains one bounded SQLite run, not independent revalidation
@@ -43,7 +48,7 @@ formal contract 不等于 runtime behavior, test source 不等于 test execution
 
 ## 当前入口
 
-- 最新保留 Daily：[2026-12-20｜连接局部变更信号不等于对象版本](records/2026-12/2026-12-20.md)
+- 最新保留 Daily：[2026-12-21｜对象代际更替后，主键与修订号可能重用](records/2026-12/2026-12-21.md)
 - [12 月月度事实源](records/2026-12.md)：12/01–20 二十份日期化 Daily，月份 OPEN，独立窗口另行核验
 - [W49 派生审查](audits/2026-W49.md)：11/30–12/06 的日期分母，不计入新实验或独立复验
 
