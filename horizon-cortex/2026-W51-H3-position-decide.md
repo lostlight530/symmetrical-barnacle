@@ -1,12 +1,29 @@
 # H3 — W51 / 暂不把局部终态升级成全流程完成
 
+## CORTEX_RUN_HEADER
+Task ID: H3
+Target Week: 2026-W51
+Logical Week Basis: Asia/Shanghai
+Coverage Window: 2026-12-14 to 2026-12-20
+Record Provenance: HUMAN_AUTHORIZED_SUBSTITUTE
+Current Delivery State: REVIEW_CANDIDATE
+Historical Execution State: PRESERVE_DAILY_ORIGINAL_RECEIPTS
+
 Logical Period: 2026-W51 (2026-12-14T00:00+08:00 through 2026-12-21T00:00+08:00, end-exclusive)
 Task: welcome/horizon/H3; closed-week prospective synthesis prepared 2026-12-21T04:02:52.791Z
 Producer: Relay, authorized bounded substitute
 Source main: `824a60d52e5aad56539df8125a99435c95614416`
 Decision: NO_DECISION / NO_HOST_CHANGE; weekly review executed, remote delivery is separate
 
-## 本周来源覆盖
+## INPUT_RECORD
+
+Daily Coverage Matrix: 14/14 同周存档来源，由本周合成读取，详见周来源矩阵或同周上游的固定路径
+Inherited Evidence: 保留实际源状态与身份，重复材料不是独立验证
+Independent Evidence Added: NONE
+Missing Inputs Preserved: 无缺失日期路径；宿主生产效果与独立再验证仍未知
+Decision Evidence Basis: READ_ONLY_DAILY_SOURCE_SYNTHESIS
+
+## WEEKLY_SIGNAL_SYNTHESIS
 
 按 [Horizon 证据政策](EVIDENCE_POLICY.md) 从周一到周日的 7 个闭合日期原样复核 14/14 个固定路径，以下是存档自报原始执行状态；完整路径覆盖不意味着运行复现、外部验证或生产认可。没有把同一日 Observe 与 Orient 计为独立来源，也不把一天内的两条记录写成两个事故
 
@@ -34,3 +51,22 @@ Decision: NO_DECISION / NO_HOST_CHANGE; weekly review executed, remote delivery 
 Dec14 的调用配对与上下文预算是两个约束；Dec15–17 区分取消来源、接收确认和清理；Dec18–20 的账本、待写与隔离控制说明消息、检查点与持久效果的证据不共享同一身份。
 
 若只有某次回调/回复、释放尝试或临时数据，却无可核验的目标对象历史和精确尝试回执，仍不能断言最终效果。外部系统真实覆盖、故障率、生产部署和独立复现为 UNKNOWN 或 NOT_TESTED。Horizon 判断不等于宿主治理或自动推广。本轮独立周合成不追写 Daily 状态，December OPEN / month close NOT_DUE。
+
+## DECISION_SET
+
+Decision ID: DEC-2026W51-HORIZON-01
+Decision Status: NO_HOST_CHANGE
+仅保留观察路径和可反驳的研究验证入口
+
+## DO_NOT_PURSUE
+
+Host Repository Change: NO
+不依据历史记录数量推断独立实验、实际事故或系统采用
+
+## HANDOFF_TO_H4
+
+只交接上述 Decision ID 的后续验证设计，当前未启用宿主变更
+
+## BOUNDARY_CHECK
+
+Boundary Violation: NO
