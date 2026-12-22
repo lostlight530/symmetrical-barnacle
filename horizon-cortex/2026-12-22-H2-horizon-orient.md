@@ -22,7 +22,7 @@ Source main: 6a669dea0afd20d9bb062360b31034eb892c2ac9
 
 ## INPUT_RECORD
 
-实际前置 [PR #1234](https://github.com/lostlight530/welcome-to-github/pull/1234) 已合并并从当时最新 main 读回 [源记录](https://github.com/lostlight530/welcome-to-github/blob/6a669dea0afd20d9bb062360b31034eb892c2ac9/horizon-cortex/2026-12-22-H1-signal-observe.md)，精确 blob 603db1d9afb3fe1a1811c5fc42a03ebb56bba224。在完成合并回读后开始本轮，非同一未合并候选，前置真实满足。执行 UTC 2026-12-22T04:50:04.096Z–2026-12-22T04:50:04.099Z，v24.24.0
+实际前置 [PR #1234](https://github.com/lostlight530/welcome-to-github/pull/1234) 已合并并从当时最新 main 读回 [源记录](https://github.com/lostlight530/welcome-to-github/blob/6a669dea0afd20d9bb062360b31034eb892c2ac9/horizon-cortex/2026-12-22-H1-signal-observe.md)，精确 blob 603db1d9afb3fe1a1811c5fc42a03ebb56bba224. 在完成合并回读后开始本轮，非同一未合并候选，前置真实满足. 执行 UTC 2026-12-22T04:50:04.096Z–2026-12-22T04:50:04.099Z，v24.24.0
 
 ## SIGNAL_CLASSIFICATION
 
@@ -30,7 +30,7 @@ Signal Class: BOUNDED_CONTEXT_AND_CURRENT_AUTHORITY_BOUNDARY
 
 ## ORIENTATION_NOTES
 
-H2_RESTATEMENT_DOES_NOT_UPGRADE_H1_EVIDENCE。继承 H1 默认 before、显式 specified、父 after 的本地观察，不把新合成模型当成 CPython 独立复现。将 context identifier、grant epoch 与 current epoch、receipt presence 独立输入，三个合成个案实际断言
+H2_RESTATEMENT_DOES_NOT_UPGRADE_H1_EVIDENCE. 继承 H1 默认 before、显式 specified、父 after 的本地观察，不把新合成模型当成 CPython 独立复现. 将 context identifier、grant epoch 与 current epoch、receipt presence 独立输入，三个合成个案实际断言
 
 | 合成情形 | context | 授权世代匹配 | 效果回执存在 |
 | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ H2_RESTATEMENT_DOES_NOT_UPGRADE_H1_EVIDENCE。继承 H1 默认 before、显式 s
 
 ## NO_DECISION_SECTION
 
-同一 before 的两行 grant epoch 判定不同；即使世代匹配仍有回执未知的反例。世代匹配只是本模型的定义，不是现实授权或真实接收端确认。NO_DECISION，未改宿主。需要权威授予方、撤销边界、目标与 operation id、接收凭证
+同一 before 的两行 grant epoch 判定不同；即使世代匹配仍有回执未知的反例. 世代匹配只是本模型的定义，不是现实授权或真实接收端确认. NO_DECISION，未改宿主. 需要权威授予方、撤销边界、目标与 operation id、接收凭证
 
 ## NEXT_HANDOFF
 
