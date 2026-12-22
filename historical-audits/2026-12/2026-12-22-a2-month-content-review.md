@@ -206,3 +206,9 @@ Each row links actual currently retained dated sources; source count is inventor
 ## Output state
 
 Current A2 prospective candidate; exact-head review and merge separate. No historical source overwritten, no native execution replaced, no new schedule or release. No final month closure, no unsupported inference.
+
+## 2026-12-22 — 后续交付关系补充
+
+原 A2 截点早于本日辅助研究交付，原文 NOT_OBSERVED / candidate 判断保留为当时事实，不回填原覆盖数或实际执行时间。本轮随后读取确认 [原始交付 #1238](https://github.com/lostlight530/welcome-to-github/pull/1238) 于 2026-12-22T05:01:59Z 合并，merge `b35ac755fa44f2775825714a1ee40b851c699a11`；[本日记录](https://github.com/lostlight530/welcome-to-github/blob/b35ac755fa44f2775825714a1ee40b851c699a11/parallax/records/2026-12/2026-12-22.md) 的保留 blob 为 `ffaac8c4846ca169a796f3ddb1427d0e8d61529c`
+
+当前关系为 LATER_DELIVERED_AND_RETAINED：辅助研究已从候选进入后续主干保留状态，原文中的缺口不再作为当前缺口；原始研究仍保留 PARTIAL 与受控模型范围。本次是文档关系回读，未重跑原实验、不新增独立来源、不提升为生产、科学复现或自然月结，也不改变原始 A2 additions 或当时覆盖身份
