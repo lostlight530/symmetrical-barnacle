@@ -202,3 +202,16 @@ This proposal changes INDEX only. Original source bodies and paths are retained;
 - Tracked transient-artifact inspection: PASS_SCOPED; no confirmed disposable cache, build, temporary or debug path requiring removal under the inspected name/extension rules. No deletion or rename justified; this is not an inspection of ignored/untracked files on the user's machine.
 - Observed main check runs at the preceding post-merge review: 5 success, 1 skipped, zero failed; skipped is not PASS. Native reruns and local full-suite reproduction not performed by this cloud review.
 - Final cloud delivery / archive-navigation / tracked-artifact disposition: PASS_SCOPED / NO_CHANGE_REQUIRED to underlying content. Original historical PARTIAL, FAILED, BLOCKED, UNKNOWN, NOT_DUE and numeric gates retain their recorded scope and clock. Whole-corpus semantic coverage and original A1/A2 acceptance are not promoted: the local delivery PR recorded IN_PROGRESS, and a complete final coverage receipt has not been established here. No new cadence, schema, scientific claim or historical task credit.
+
+## December 2026 periodic audit navigation — 2026-12-24 AS_OF
+
+These retained independent periodic records remain in their dated owner directory. Navigation does not create new audit or Native execution, and does not upgrade their original cutoffs or classifications.
+
+| Actual retained record | Original delivery | Fixed report blob | Boundary |
+| --- | --- | --- | --- |
+| [D7, Dec07](2026-12/2026-12-07-d7-periodic-as-of.md) | [#1138](https://github.com/lostlight530/welcome-to-github/pull/1138) | `6b2b4d0fd17d082aa185eb72784622328cba395c` | Dec07 AS_OF; retained partial day |
+| [D10, Dec10](2026-12/2026-12-10-d10-periodic-as-of.md) | [#1157](https://github.com/lostlight530/welcome-to-github/pull/1157) | `307035a52df2e58a2cf850a0b28306a933b31aec` | Dec10 AS_OF, PARTIAL_WINDOW |
+| [D14, Dec01–14](2026-12/2026-12-15-d14-dec01-14-pattern-review.md) | [#1192](https://github.com/lostlight530/welcome-to-github/pull/1192) | `223804a752d4a9ac96560876d9345f969a4c42aa` | Actual Dec15 delivery; not a Dec14 run |
+| [Supplemental D20](2026-12/2026-12-20-d20-periodic-as-of.md) | [#1224](https://github.com/lostlight530/welcome-to-github/pull/1224) | `6d7e3edb4588e6f7b8ded7a43eb059583b54b4d0` | Requested supplemental AS_OF, not registered cadence replacement |
+
+D30 is NOT_DUE at this Dec24 cut and December remains OPEN. The four paths and blobs were checked against fixed [main `6642f90f3040`](https://github.com/lostlight530/welcome-to-github/commit/6642f90f3040906c7c3746181ec4ae1fad1c7b93), and the four original merged PR associations were read from their originating commits. This is a navigation supplement only; no historic body, experiment or scheduler altered.
