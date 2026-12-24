@@ -224,3 +224,18 @@
 - 169/169 exact source objects matched current full tree; native coverage and actual CI separate from artifact existence
 - Original A2 final head line count, GitHub merge and main readback are external delivery checks, not preclaimed by this candidate
 - No independent scientific replication, access or runtime outcome invented
+
+## Correction History — 2026-12-24 — deposited experimental attachments
+
+- Observed retrospectively at 2026-12-24T05:00:02.140Z UTC, on readback of main `3c54fb0d2e21765ec93ce10dc32b48ca1924e1e5`; original record preserved as [fixed original](https://github.com/lostlight530/welcome-to-github/blob/3c54fb0d2e21765ec93ce10dc32b48ca1924e1e5/historical-audits/2026-12/2026-12-24-a2-month-content-review.md), blob `b610241ed63a975af50acd78ecc9d204011810a2`
+- The original source register enumerated dated native reports but omitted three contemporaneously deposited Parallax control scripts carrying underscore-form dates. The scripts are directly supported by their Dec10–12 owning Daily records and exist in the original pinned A2 tree. Date-name enumeration of Markdown alone was insufficient
+- Reconciliation: original registered paths 169; 3 additional distinct eligible evidence attachments; corrected source inventory 172. Original dated denominator remains the report-path count; each of Dec10, Dec11, Dec12 carries one additional deposited attachment. Historical original execution completeness is not retroactively claimed
+- Original accepted A1 dependency remains the exact previously observed blob `36f6bb9105a9dbb4e40f8a671c7fb5d55a55dc84`, not the corrected future state. This supplement aligns the two documentary registers without claiming A2 reran or consumed a later correction
+
+| Supplemental pinned path | Git blob | Source identity and retained boundary |
+| --- | --- | --- |
+| [`parallax/tools/blocked_approval_controls_2026_12_10.py`](https://github.com/lostlight530/welcome-to-github/blob/d8e28aaaf000ef1918a510883056c14ef13c7d58/parallax/tools/blocked_approval_controls_2026_12_10.py) | `45fa2eaefce39b67938e8f04ba867971d2b12082` | 1826 bytes in frozen tree; Dec10 SQLite marker/effect and scoped-owner control; Daily reports exit 0, retained source |
+| [`parallax/tools/cancellation_controls_2026_12_11.py`](https://github.com/lostlight530/welcome-to-github/blob/d8e28aaaf000ef1918a510883056c14ef13c7d58/parallax/tools/cancellation_controls_2026_12_11.py) | `1ef715dda1202b1bf206adb7da24846d7b8db393` | 1532 bytes in frozen tree; Dec11 deterministic asyncio disposal/cancellation control; Daily reports exit 0 and expected disposal counts |
+| [`parallax/tools/path_identity_controls_2026_12_12.py`](https://github.com/lostlight530/welcome-to-github/blob/d8e28aaaf000ef1918a510883056c14ef13c7d58/parallax/tools/path_identity_controls_2026_12_12.py) | `e1634bf6f0c563841cd9068c7ea780e2570a2705` | 1224 bytes in frozen tree; Dec12 authored dictionary target/generation controls; Daily reports exit 0 and links this repository copy; same authored family across repositories |
+
+All three source contents were read at the fixed original A1 revision and the exact matching path/blob identities confirmed in both original trees. The native recorded execution receipts were inspected as documentary evidence; no new execution, rerun, vendor SDK evaluation, external side effect or independent experiment is claimed. Disposition: APPEND_RELATION; no native file changed and no new scientific conclusion.
