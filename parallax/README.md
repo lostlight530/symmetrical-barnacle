@@ -1,9 +1,14 @@
-- 每日专题: 154
-- 当前专题研究批次: 184
-- 当前专题独立执行日期窗口: 149
-- 最新每日归属日期: 2026-12-23
+- 每日专题: 155
+- 当前专题研究批次: 185
+- 当前专题独立执行日期窗口: 150
+- 最新每日归属日期: 2026-12-24
 
-# Current structural view — 2026-12-23 AS_OF
+# Current structural view — 2026-12-24 AS_OF
+
+- [Latest Daily](records/2026-12/2026-12-24.md) — SQL 改写行数不等于值变化或提交
+- 24 dated records; four local SQLite controls; December OPEN, independent replication NOT_EXECUTED
+
+# Prior structural view — 2026-12-23 AS_OF
 
 - [Latest Daily](records/2026-12/2026-12-23.md) — RETURNING 返回值不等于触发器后存储状态
 - 23 dated December records; bounded SQLite control, independent reproduction NOT_EXECUTED; month OPEN
@@ -58,8 +63,8 @@ formal contract 不等于 runtime behavior, test source 不等于 test execution
 
 ## 当前入口
 
-- 当前 Daily：[2026-12-23｜RETURNING 返回值不等于触发器后存储状态](records/2026-12/2026-12-23.md)
-- [12 月月度事实源](records/2026-12.md)：12/01–23 二十三份日期化 Daily，月份 OPEN，独立窗口另行核验
+- 当前 Daily：[2026-12-24｜SQL 改写行数不等于值变化或提交](records/2026-12/2026-12-24.md)
+- [12 月月度事实源](records/2026-12.md)：12/01–24 二十四份日期化 Daily，月份 OPEN，独立窗口另行核验
 - [W49 派生审查](audits/2026-W49.md)：11/30–12/06 的日期分母，不计入新实验或独立复验
 
 当前指向只表示回读基线中留存，与原文执行和结论分开；其他依据见以下保留的历史入口与计数快照
