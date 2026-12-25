@@ -1,0 +1,241 @@
+# MoonshotAI/kimi-code · docs/en/reference/kimi-acp.md
+
+> 当前有效快照. 中文说明只使用英文句号. 外部原文保持来源原貌.
+
+## 一眼看懂
+
+| 字段 | 值 |
+| --- | --- |
+| 来源仓库 | [MoonshotAI/kimi-code](https://github.com/MoonshotAI/kimi-code) |
+| 来源文件 | [docs/en/reference/kimi-acp.md](https://github.com/MoonshotAI/kimi-code/blob/1b73a9375bbed05b94b26ba5257190504c17ecea/docs/en/reference/kimi-acp.md) |
+| 来源版本 | `1b73a9375bbed05b94b26ba5257190504c17ecea` |
+| 来源目录 Tree | `1a564527564dde00fe64b1e8c221e5d42a182c77` |
+| 来源内容 Blob | `47b30efcac527c4a5fdae631f7c8c3f82fc1a669` |
+| 摄取时间 | `2026-12-25T02:12:44.529148+00:00` |
+| 归属层 | `complex-agent-systems` |
+| 可信度 | `1.0` |
+| 记忆实体 | `external_doc_moonshotai_kimi_code_docs_en_reference_kimi_acp_md` |
+
+## 本次变化
+
+- 新增行数 `17`.
+- 删除行数 `11`.
+- 内容哈希变化时才生成新快照.
+
+## 阅读导航
+
+- `kimi acp` Subcommand
+- Capability matrix
+- ACP method coverage
+- Core agent-side — IDE → agent (3 / 3)
+- Session agent-side — IDE → agent (11 / 11)
+- Client-side reverse-RPC — agent → IDE (10 / 11)
+- Extension methods
+- MCP forwarding
+- Next steps
+
+<details>
+<summary>展开完整外部原文</summary>
+
+# `kimi acp` Subcommand
+
+`kimi acp` switches Kimi Code CLI to **ACP (Agent Client Protocol)** mode: it communicates with an ACP client (such as Zed, JetBrains AI Chat, etc.) via JSON-RPC over stdin/stdout, letting the IDE directly drive kimi's sessions, prompts, and tool calls.
+
+```sh
+kimi acp
+```
+
+Once started, the command prints no banner and immediately waits for the ACP client to send an `initialize` request on stdin. Logs are written to stderr (as well as the diagnostic log under `~/.kimi-code/logs/`), so the ACP channel itself stays clean.
+
+To choose the agent or the Skills directories for every new session, put the global options before `acp`:
+
+```sh
+kimi --agent-file ~/agents/reviewer.md --skills-dir ~/team-skills acp
+```
+
+Relative paths resolve against the directory the editor starts `kimi` in, so prefer absolute paths. `--agent` and `--agent-file` apply to sessions created with `session/new`; loaded, resumed and forked sessions keep the agent they were created with. If the agent file cannot be read or is invalid, the command prints the error and exits with code `1`.
+
+The command exits when the client closes stdin. On `SIGINT`, `SIGTERM` or `SIGHUP` it closes its sessions and the MCP servers and commands it started, then exits with code `128` plus the signal number, for example `143` for `SIGTERM`, within 8 seconds. A second signal exits at once, still stopping those processes.
+
+A prompt ends when the agent stops working on it: if a background task finishes while the agent still works, the rest of the work belongs to the same `session/prompt`.
+
+When Kimi starts a turn on its own — to report a completed background task, to continue after a `Stop` hook blocks, or to run a scheduled task — `kimi acp` sends the reply and tool calls to the IDE through `session/update`, even after the previous `session/prompt` has ended. A new prompt sent while that turn is running receives `turn.agent_busy` and can be retried when the turn is complete, and `session/cancel` stops that turn.
+
+When the agent completes a goal or gets blocked, the editor receives a summary or an explanation of the blocker through `session/update`. Keep listening for updates on that session after `end_turn`. No extra client capability is required.
+
+::: tip Who calls this?
+You typically do not need to run `kimi acp` manually — this command is the subprocess entry point for IDEs. For IDE-side configuration, see [Using in IDEs](../customization/ides.md).
+:::
+
+## Capability matrix
+
+The table below lists the capabilities declared by the ACP server. The `agentCapabilities` field is returned in full in the `initialize` response, so the IDE can adjust its UI accordingly.
+
+| Capability | Value | Description |
+| --- | --- | --- |
+| `loadSession` | `true` | Supports `session/load` to resume an existing session, replaying history on load |
+| `promptCapabilities.image` | `true` | Supports ACP `image` content blocks (base64 + mimeType) |
+| `promptCapabilities.audio` | `false` | Audio prompts not yet supported |
+| `promptCapabilities.embeddedContext` | `true` | Client may send `resource`/`resource_link` embedded resource blocks; text content is injected into the prompt as `<resource uri="...">...</resource>`; blob resources are dropped with a warn |
+| `sessionCapabilities.list` | `{}` | Supports `session/list` to enumerate the current user's sessions |
+| `sessionCapabilities.resume` | `{}` | Supports `session/resume` to reattach to a session without history replay |
+| `sessionCapabilities.close` | `{}` | Supports `session/close` to tear down a live session |
+| `sessionCapabilities.delete` | `{}` | Supports `session/delete` to permanently remove a session |
+| `sessionCapabilities.fork` | `{}` | Supports `session/fork` to branch an existing session |
+| `sessionCapabilities.additionalDirectories` | `{}` | Extra working directories of one session. `session/new`, `session/load`, `session/resume`, and `session/fork` open exactly the directories in the request; an omitted or empty list opens none. Paths must be absolute and exist, except that `session/load` and `session/resume` skip a directory already saved with the session that has since been deleted; otherwise the request returns `invalidParams (-32602)` |
+| `mcpCapabilities.http` | `true` | Forwards HTTP MCP services configured by the IDE |
+| `mcpCapabilities.sse` | `true` | Forwards legacy SSE MCP services configured by the IDE |
+| `auth.logout` | `{}` | Supports ACP `logout` to drop the managed provider's token |
+
+## ACP method coverage
+
+With `@agentclientprotocol/sdk@1.x`, the ACP method set is organized by namespace: `core` and `session` cover the main agent flow, while `providers`, `nes` (inline-edit prediction), and `document` (buffer sync) are optional extension surfaces. On the client side, reverse-RPC methods are grouped under `session`, `fs`, `terminal`, and `elicitation`.
+
+**Summary: the ACP server implements the full core (3/3) and session (11/11) agent-side surface, 10/11 client reverse-RPC methods, and the `session/set_model` and `_session/steering` extensions. Not implemented: `providers/*`, `nes/*`, `document/*`, and `elicitation/complete` — requests for them return `methodNotFound`.**
+
+### Core agent-side — IDE → agent (3 / 3)
+
+| Method | Implemented | Description |
+| --- | --- | --- |
+| `initialize` | Yes | Version negotiation; returns `agentInfo: { name: 'Kimi Code CLI', version }`, capability matrix, top-level `_meta.steering.supported: true`, and `authMethods` (first-class `type:'terminal'` plus the legacy `_meta['terminal-auth']` fallback) |
+| `authenticate` | Yes | Validates `method_id='login'`; returns `authRequired (-32000)` if the token is missing, `invalidParams (-32602)` for an unknown ID |
+| `logout` | Yes | Drops the managed provider's token; subsequent gated calls return `auth_required` again |
+
+### Session agent-side — IDE → agent (11 / 11)
+
+| Method | Implemented | Description |
+| --- | --- | --- |
+| `session/new` | Yes | Accepts `cwd` / `mcpServers` / `additionalDirectories`; returns `sessionId` + `configOptions[]` + `modes`. A `cwd` that is not an absolute path to an existing directory returns `invalidParams (-32602)` |
+| `session/load` | Yes | Restores a session from disk with the `additionalDirectories` in the request, and replays history via `session/update` before the response settles, including the images of user messages, the diffs of edits and the current to-do list as a `plan`. `cwd` must be the session's directory, as returned by `session/list`; any other directory returns `invalidParams (-32602)` |
+| `session/resume` | Yes | Lightweight sibling of `session/load`; takes `additionalDirectories` the same way and skips history replay. `cwd` is checked the same way |
+| `session/list` | Yes | Enumerates sessions on disk, filterable by `cwd`; sessions with saved extra directories return them as `additionalDirectories` |
+| `session/fork` | Yes | Branches a source session; opens the `additionalDirectories` in the request and does not inherit those of the source. `cwd` / `mcpServers` on the request are ignored |
+| `session/close` | Yes | Best-effort teardown: cancels any in-flight turn, disposes per-session resources, and closes the live session; an unknown id is not an error |
+| `session/delete` | Yes | Permanently removes a session and its persisted data. Subsequent `session/list` calls omit the deleted session. An unknown ID returns `invalidParams (-32602)`. |
+| `session/prompt` | Yes | Accepts `text` / `image` / `resource` / `resource_link` content blocks; streams `agent_message_chunk`. A turn that fails after it has started returns a JSON-RPC error: `authRequired (-32000)` for an authentication failure, otherwise `-32603` with the error message as `message` and its error code in `data.code`. A response blocked by the provider's content filter ends with the `refusal` stop reason, a response cut short by the model's output limit ends with `max_tokens`, and a turn that fails after `session/cancel` still ends with `cancelled`. `/compact` returns once the compaction finishes, fails or is cancelled; `session/cancel` stops it |
+| `session/cancel` | Yes | Interrupts the current turn (a JSON-RPC `$/cancel_request` for a prompt lands in the same cancel path) |
+| `session/set_mode` | Yes | Validates `modeId`; the same underlying mode switch as `set_config_option({configId:'mode'})` |
+| `session/set_config_option` | Yes | Unified model / thinking / mode picker dispatcher. An unknown value returns `invalidParams (-32602)` |
+
+`kimi acp` refreshes the model lists of your providers in the background at startup, without delaying session creation. When this refresh changes a list, open sessions receive a `config_option_update`. To turn it off, set `refresh_on_start = false` under `[model_catalog]` in `config.toml`, or set the environment variable `KIMI_CODE_MODEL_CATALOG_REFRESH_ON_START=0`.
+
+When a session's model is no longer available, `kimi acp` tells you which model is missing and marks it as unavailable in the model picker. It does not switch to another model: messages fail until you choose one. If your default model is no longer available, a new session opens without a model and asks you to choose one. If the provider names a replacement when it removes your default model, open sessions using that model move to the replacement and `kimi acp` tells you which one. If your organization's policy blocks the model or permission mode of a session, opening it switches to an allowed one, and `kimi acp` tells you that too.
+
+In the mode picker, Auto (`auto`) can approve sensitive operations automatically and honors explicit deny rules. YOLO (`yolo`) automatically approves routine operations and can still prompt for sensitive actions.
+
+Sessions created or restored with Plan mode active report Plan in both mode pickers. Approving a plan or choosing Reject and Exit updates the pickers to the effective permission mode.
+
+### Client-side reverse-RPC — agent → IDE (10 / 11)
+
+| Method | Implemented | Description |
+| --- | --- | --- |
+| `session/update` | Yes | Streams `agent_message_chunk` / `tool_call*` / `plan` / `config_option_update` / `available_commands_update`; `user_message_chunk` / `agent_message_chunk` / `agent_thought_chunk` carry stable `messageId` values. Retry progress is sent as a warning `notice` when the client advertises `clientCapabilities.session.notices`; other clients receive the same status in an `agent_message_chunk`. Synthetic retry updates are not added to model history |
+| `session/request_permission` | Yes | Shared channel for tool approvals and questions. Bash approvals include the complete command and working directory, file writes the content, and MCP calls the arguments. When a subagent asks, `toolCall.content` includes a `sub agent · <description>` line that names it. Resolved absolute file targets appear in `toolCall.locations` |
+| `fs/read_text_file` | Yes | Engine file reads are routed to the client when it advertises `fsCapabilities`. A file the client reports as not found is read from disk. Kimi's own session files, such as the plan, are always read from and written to disk |
+| `fs/write_text_file` | Yes | Engine file writes are routed to the client |
+| `terminal/create` · `output` · `release` · `kill` · `wait_for_exit` | Yes | Shell executions reverse-RPC to the client when it advertises `clientCapabilities.terminal`. Otherwise the command runs locally, and what it has printed so far is sent as `tool_call_update` text content while it runs |
+| `elicitation/create` | Yes | Ask-user questions go through the native form when the client advertises `elicitation.form`; RPC failures fall back to `session/request_permission` |
+| `elicitation/complete` | No | |
+
+If the editor returns an error or an unrecognized option during tool approval, Kimi Code reports an approval failure. It skips the tool and saves no session permission. The [PermissionResult hook](../customization/hooks.md) receives `decision: "error"`. If plan approval fails, the turn ends and Plan mode stays active.
+
+### Extension methods
+
+| Method | Implemented | Description |
+| --- | --- | --- |
+| `session/set_model` | Yes | Carried over from the ACP 0.23 unstable surface as an extension method; equivalent to `set_config_option({configId:'model'})` |
+| `_session/steering` | Yes | Injects a follow-up message into a running turn (equivalent to `Ctrl-S` steering in the TUI). Accepts `{ sessionId, prompt }` and returns `{ outcome: 'injected' }` when a turn is running, keeping the original `session/prompt` pending until the turn including the steered input finishes. When no turn is running, returns `{ outcome: 'promptRequired', reason: 'noRunningTurn' }` without consuming the input, so the client can submit it via `session/prompt` |
+
+All methods not listed above return `methodNotFound`.
+
+## MCP forwarding
+
+When an ACP client provides `mcpServers` in `session/new` or `session/load`, the ACP server performs the following conversions:
+
+- `http` → kimi's `transport: 'http'` configuration
+- `stdio` → kimi's `transport: 'stdio'` configuration
+- `sse` → kimi's `transport: 'sse'` configuration
+- `acp` → discarded with a warn log entry
+
+## Next steps
+
+- [Using in IDEs](../customization/ides.md) — Zed / JetBrains configuration steps and troubleshooting
+- [`kimi` Command Reference](./kimi-command.md) — Complete subcommand list
+
+</details>
+
+<details>
+<summary>展开完整版本差异</summary>
+
+```diff
+--- previous
+
++++ 47b30efcac527c4a5fdae631f7c8c3f82fc1a669
+
+@@ -18,7 +18,9 @@
+
+ 
+ The command exits when the client closes stdin. On `SIGINT`, `SIGTERM` or `SIGHUP` it closes its sessions and the MCP servers and commands it started, then exits with code `128` plus the signal number, for example `143` for `SIGTERM`, within 8 seconds. A second signal exits at once, still stopping those processes.
+ 
+-When Kimi starts a turn on its own — to report a completed background task, to continue after a `Stop` hook blocks, or to run a scheduled task — `kimi acp` sends the reply and tool calls to the IDE through `session/update`, even after the previous `session/prompt` has ended. A new prompt sent while that turn is running receives `turn.agent_busy` and can be retried when the turn is complete.
++A prompt ends when the agent stops working on it: if a background task finishes while the agent still works, the rest of the work belongs to the same `session/prompt`.
++
++When Kimi starts a turn on its own — to report a completed background task, to continue after a `Stop` hook blocks, or to run a scheduled task — `kimi acp` sends the reply and tool calls to the IDE through `session/update`, even after the previous `session/prompt` has ended. A new prompt sent while that turn is running receives `turn.agent_busy` and can be retried when the turn is complete, and `session/cancel` stops that turn.
+ 
+ When the agent completes a goal or gets blocked, the editor receives a summary or an explanation of the blocker through `session/update`. Keep listening for updates on that session after `end_turn`. No extra client capability is required.
+ 
+@@ -41,7 +43,7 @@
+
+ | `sessionCapabilities.close` | `{}` | Supports `session/close` to tear down a live session |
+ | `sessionCapabilities.delete` | `{}` | Supports `session/delete` to permanently remove a session |
+ | `sessionCapabilities.fork` | `{}` | Supports `session/fork` to branch an existing session |
+-| `sessionCapabilities.additionalDirectories` | `{}` | Extra working directories; honored on `session/new` and cold `session/load` / `session/resume` |
++| `sessionCapabilities.additionalDirectories` | `{}` | Extra working directories of one session. `session/new`, `session/load`, `session/resume`, and `session/fork` open exactly the directories in the request; an omitted or empty list opens none. Paths must be absolute and exist, except that `session/load` and `session/resume` skip a directory already saved with the session that has since been deleted; otherwise the request returns `invalidParams (-32602)` |
+ | `mcpCapabilities.http` | `true` | Forwards HTTP MCP services configured by the IDE |
+ | `mcpCapabilities.sse` | `true` | Forwards legacy SSE MCP services configured by the IDE |
+ | `auth.logout` | `{}` | Supports ACP `logout` to drop the managed provider's token |
+@@ -64,17 +66,21 @@
+
+ 
+ | Method | Implemented | Description |
+ | --- | --- | --- |
+-| `session/new` | Yes | Accepts `cwd` / `mcpServers` / `additionalDirectories`; returns `sessionId` + `configOptions[]` + `modes` |
+-| `session/load` | Yes | Restores a session from disk, merges `additionalDirectories`, and replays history via `session/update` before the response settles. `cwd` must be the session's directory, as returned by `session/list`; any other directory returns `invalidParams (-32602)` |
+-| `session/resume` | Yes | Lightweight sibling of `session/load`; merges `additionalDirectories` and skips history replay. `cwd` is checked the same way |
+-| `session/list` | Yes | Enumerates sessions on disk, filterable by `cwd` |
+-| `session/fork` | Yes | Branches a source session; `cwd` / `additionalDirectories` / `mcpServers` on the request are ignored with a warning |
++| `session/new` | Yes | Accepts `cwd` / `mcpServers` / `additionalDirectories`; returns `sessionId` + `configOptions[]` + `modes`. A `cwd` that is not an absolute path to an existing directory returns `invalidParams (-32602)` |
++| `session/load` | Yes | Restores a session from disk with the `additionalDirectories` in the request, and replays history via `session/update` before the response settles, including the images of user messages, the diffs of edits and the current to-do list as a `plan`. `cwd` must be the session's directory, as returned by `session/list`; any other directory returns `invalidParams (-32602)` |
++| `session/resume` | Yes | Lightweight sibling of `session/load`; takes `additionalDirectories` the same way and skips history replay. `cwd` is checked the same way |
++| `session/list` | Yes | Enumerates sessions on disk, filterable by `cwd`; sessions with saved extra directories return them as `additionalDirectories` |
++| `session/fork` | Yes | Branches a source session; opens the `additionalDirectories` in the request and does not inherit those of the source. `cwd` / `mcpServers` on the request are ignored |
+ | `session/close` | Yes | Best-effort teardown: cancels any in-flight turn, disposes per-session resources, and closes the live session; an unknown id is not an error |
+ | `session/delete` | Yes | Permanently removes a session and its persisted data. Subsequent `session/list` calls omit the deleted session. An unknown ID returns `invalidParams (-32602)`. |
+-| `session/prompt` | Yes | Accepts `text` / `image` / `resource` / `resource_link` content blocks; streams `agent_message_chunk`. A turn that fails after it has started returns a JSON-RPC error: `authRequired (-32000)` for an authentication failure, otherwise `-32603` with the error message as `message` and its error code in `data.code`. A response blocked by the provider's content filter ends with the `refusal` stop reason, and a turn that fails after `session/cancel` still ends with `cancelled` |
++| `session/prompt` | Yes | Accepts `text` / `image` / `resource` / `resource_link` content blocks; streams `agent_message_chunk`. A turn that fails after it has started returns a JSON-RPC error: `authRequired (-32000)` for an authentication failure, otherwise `-32603` with the error message as `message` and its error code in `data.code`. A response blocked by the provider's content filter ends with the `refusal` stop reason, a response cut short by the model's output limit ends with `max_tokens`, and a turn that fails after `session/cancel` still ends with `cancelled`. `/compact` returns once the compaction finishes, fails or is cancelled; `session/cancel` stops it |
+ | `session/cancel` | Yes | Interrupts the current turn (a JSON-RPC `$/cancel_request` for a prompt lands in the same cancel path) |
+ | `session/set_mode` | Yes | Validates `modeId`; the same underlying mode switch as `set_config_option({configId:'mode'})` |
+-| `session/set_config_option` | Yes | Unified model / thinking / mode picker dispatcher |
++| `session/set_config_option` | Yes | Unified model / thinking / mode picker dispatcher. An unknown value returns `invalidParams (-32602)` |
++
++`kimi acp` refreshes the model lists of your providers in the background at startup, without delaying session creation. When this refresh changes a list, open sessions receive a `config_option_update`. To turn it off, set `refresh_on_start = false` under `[model_catalog]` in `config.toml`, or set the environment variable `KIMI_CODE_MODEL_CATALOG_REFRESH_ON_START=0`.
++
++When a session's model is no longer available, `kimi acp` tells you which model is missing and marks it as unavailable in the model picker. It does not switch to another model: messages fail until you choose one. If your default model is no longer available, a new session opens without a model and asks you to choose one. If the provider names a replacement when it removes your default model, open sessions using that model move to the replacement and `kimi acp` tells you which one. If your organization's policy blocks the model or permission mode of a session, opening it switches to an allowed one, and `kimi acp` tells you that too.
+ 
+ In the mode picker, Auto (`auto`) can approve sensitive operations automatically and honors explicit deny rules. YOLO (`yolo`) automatically approves routine operations and can still prompt for sensitive actions.
+ 
+@@ -85,8 +91,8 @@
+
+ | Method | Implemented | Description |
+ | --- | --- | --- |
+ | `session/update` | Yes | Streams `agent_message_chunk` / `tool_call*` / `plan` / `config_option_update` / `available_commands_update`; `user_message_chunk` / `agent_message_chunk` / `agent_thought_chunk` carry stable `messageId` values. Retry progress is sent as a warning `notice` when the client advertises `clientCapabilities.session.notices`; other clients receive the same status in an `agent_message_chunk`. Synthetic retry updates are not added to model history |
+-| `session/request_permission` | Yes | Shared channel for tool approvals and questions. Bash approvals include the complete command and working directory. When a subagent asks, `toolCall.content` includes a `sub agent · <description>` line that names it. Resolved absolute file targets appear in `toolCall.locations` |
+-| `fs/read_text_file` | Yes | Engine file reads are routed to the client when it advertises `fsCapabilities` |
++| `session/request_permission` | Yes | Shared channel for tool approvals and questions. Bash approvals include the complete command and working directory, file writes the content, and MCP calls the arguments. When a subagent asks, `toolCall.content` includes a `sub agent · <description>` line that names it. Resolved absolute file targets appear in `toolCall.locations` |
++| `fs/read_text_file` | Yes | Engine file reads are routed to the client when it advertises `fsCapabilities`. A file the client reports as not found is read from disk. Kimi's own session files, such as the plan, are always read from and written to disk |
+ | `fs/write_text_file` | Yes | Engine file writes are routed to the client |
+ | `terminal/create` · `output` · `release` · `kill` · `wait_for_exit` | Yes | Shell executions reverse-RPC to the client when it advertises `clientCapabilities.terminal`. Otherwise the command runs locally, and what it has printed so far is sent as `tool_call_update` text content while it runs |
+ | `elicitation/create` | Yes | Ask-user questions go through the native form when the client advertises `elicitation.form`; RPC failures fall back to `session/request_permission` |
+```
+
+</details>

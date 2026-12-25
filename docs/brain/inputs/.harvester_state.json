@@ -5,19 +5,19 @@
     "BerriAI/litellm": {
       "documents": {
         "README.md": {
-          "blob_sha": "fd0dd36e17d63cea7802a2734fdfb0e07f47033f",
-          "commit_sha": "a464435ffc1729a20ea3db5aea718660fdbdb013",
-          "content_hash": "e9438114739bac1f9dff0f873e8c4ba40e5ad409ef8373d0c4d4b87ecad0fd0b",
+          "blob_sha": "3214392a290570dc821b7bc55d0e328e677b74f1",
+          "commit_sha": "95952f23a6398c5d53d834f7547da8d6d7654e93",
+          "content_hash": "108c8c046bf193abfd41049ee66610d6e61b390834d0c14fe6e832ad6233162a",
           "entity_id": "doc_berriai_litellm_readme_md_32b0160dbaaf",
-          "observed_blob_sha": "fd0dd36e17d63cea7802a2734fdfb0e07f47033f",
-          "observed_commit_sha": "a464435ffc1729a20ea3db5aea718660fdbdb013",
-          "observed_tree_sha": "44a29cea8e196caa90aa73a7784f8c5f6ae489d5",
-          "output": "current/complex-agent-systems/berriai_litellm/README.md__fd0dd36e17d6__a464435ffc17.md",
-          "sha": "fd0dd36e17d63cea7802a2734fdfb0e07f47033f",
-          "tree_sha": "44a29cea8e196caa90aa73a7784f8c5f6ae489d5"
+          "observed_blob_sha": "3214392a290570dc821b7bc55d0e328e677b74f1",
+          "observed_commit_sha": "95952f23a6398c5d53d834f7547da8d6d7654e93",
+          "observed_tree_sha": "ecdcf69554c953bb0f33079b9e94e84ec2147468",
+          "output": "current/complex-agent-systems/berriai_litellm/README.md__3214392a2905__95952f23a639.md",
+          "sha": "3214392a290570dc821b7bc55d0e328e677b74f1",
+          "tree_sha": "ecdcf69554c953bb0f33079b9e94e84ec2147468"
         }
       },
-      "last_checked_at": "2026-12-23T01:58:37.189597+00:00"
+      "last_checked_at": "2026-12-25T02:12:33.563889+00:00"
     },
     "ModelEngine-Group/nexent": {
       "documents": {
@@ -92,16 +92,16 @@
           "tree_sha": "b0596bb7e3acc77326ad0e7791b2543deac2bbbf"
         },
         "docs/en/customization/agents.md": {
-          "blob_sha": "b4b2c1af6260731a4953eeb1f9971ab3b5fc904e",
-          "commit_sha": "514a68bb3d4b3916065f008af87512af2271f8a4",
-          "content_hash": "d69e050ac37a9306855521a24ceb88eba618799e01489d4806616c3a0e757339",
+          "blob_sha": "132604e5c0bfcb26bb6f66fa09b8e23619290a95",
+          "commit_sha": "1b73a9375bbed05b94b26ba5257190504c17ecea",
+          "content_hash": "e3cba417bd05299cb886d4c1b9337ecbd59e320523592d6de4da0f3683c0101b",
           "entity_id": "external_doc_moonshotai_kimi_code_docs_en_customization_agents_md",
-          "observed_blob_sha": "b4b2c1af6260731a4953eeb1f9971ab3b5fc904e",
-          "observed_commit_sha": "514a68bb3d4b3916065f008af87512af2271f8a4",
-          "observed_tree_sha": "0b281b7d801f68885e2d5ac14488e4170bf300df",
-          "output": "current/complex-agent-systems/moonshotai_kimi_code/docs__en__customization__agents.md__b4b2c1af6260__514a68bb3d4b.md",
-          "sha": "b4b2c1af6260731a4953eeb1f9971ab3b5fc904e",
-          "tree_sha": "0b281b7d801f68885e2d5ac14488e4170bf300df"
+          "observed_blob_sha": "132604e5c0bfcb26bb6f66fa09b8e23619290a95",
+          "observed_commit_sha": "1b73a9375bbed05b94b26ba5257190504c17ecea",
+          "observed_tree_sha": "1a564527564dde00fe64b1e8c221e5d42a182c77",
+          "output": "current/complex-agent-systems/moonshotai_kimi_code/docs__en__customization__agents.md__132604e5c0bf__1b73a9375bbe.md",
+          "sha": "132604e5c0bfcb26bb6f66fa09b8e23619290a95",
+          "tree_sha": "1a564527564dde00fe64b1e8c221e5d42a182c77"
         },
         "docs/en/customization/mcp.md": {
           "blob_sha": "08a54604ddf3e5353d89a05ee15ccd3233f0837c",
@@ -140,28 +140,28 @@
           "tree_sha": "3df42e0b250dd2ad99d40c55990140c562d7a8c4"
         },
         "docs/en/reference/kimi-acp.md": {
-          "blob_sha": "89e58e8b5b6424f4cbbfb5df5bb401e34d37afee",
-          "commit_sha": "514a68bb3d4b3916065f008af87512af2271f8a4",
-          "content_hash": "bc818468267691635f07bee09be61dc8ea505f74a50c3e86ba24900941f0cd7f",
+          "blob_sha": "47b30efcac527c4a5fdae631f7c8c3f82fc1a669",
+          "commit_sha": "1b73a9375bbed05b94b26ba5257190504c17ecea",
+          "content_hash": "fadf2f26f5443dc2e11c79791b968767080325b761c919c692850ea2f6059620",
           "entity_id": "external_doc_moonshotai_kimi_code_docs_en_reference_kimi_acp_md",
-          "observed_blob_sha": "89e58e8b5b6424f4cbbfb5df5bb401e34d37afee",
-          "observed_commit_sha": "514a68bb3d4b3916065f008af87512af2271f8a4",
-          "observed_tree_sha": "0b281b7d801f68885e2d5ac14488e4170bf300df",
-          "output": "current/complex-agent-systems/moonshotai_kimi_code/docs__en__reference__kimi-acp.md__89e58e8b5b64__514a68bb3d4b.md",
-          "sha": "89e58e8b5b6424f4cbbfb5df5bb401e34d37afee",
-          "tree_sha": "0b281b7d801f68885e2d5ac14488e4170bf300df"
+          "observed_blob_sha": "47b30efcac527c4a5fdae631f7c8c3f82fc1a669",
+          "observed_commit_sha": "1b73a9375bbed05b94b26ba5257190504c17ecea",
+          "observed_tree_sha": "1a564527564dde00fe64b1e8c221e5d42a182c77",
+          "output": "current/complex-agent-systems/moonshotai_kimi_code/docs__en__reference__kimi-acp.md__47b30efcac52__1b73a9375bbe.md",
+          "sha": "47b30efcac527c4a5fdae631f7c8c3f82fc1a669",
+          "tree_sha": "1a564527564dde00fe64b1e8c221e5d42a182c77"
         },
         "docs/en/reference/tools.md": {
-          "blob_sha": "928fd90714ae53f65916b840203da9662b322200",
-          "commit_sha": "514a68bb3d4b3916065f008af87512af2271f8a4",
-          "content_hash": "50a0cf3a1045abc54034868ca29652d3e243e95bd5eb24bbfaa624fc6ab6bdd8",
+          "blob_sha": "6bcd507e077528bc40e3ad949f2ae5c42f0a5948",
+          "commit_sha": "1b73a9375bbed05b94b26ba5257190504c17ecea",
+          "content_hash": "a0a01355965f3cea73e14bf709df24b331714c3863ab93b41e73eb6e056011a4",
           "entity_id": "external_doc_moonshotai_kimi_code_docs_en_reference_tools_md",
-          "observed_blob_sha": "928fd90714ae53f65916b840203da9662b322200",
-          "observed_commit_sha": "514a68bb3d4b3916065f008af87512af2271f8a4",
-          "observed_tree_sha": "0b281b7d801f68885e2d5ac14488e4170bf300df",
-          "output": "current/complex-agent-systems/moonshotai_kimi_code/docs__en__reference__tools.md__928fd90714ae__514a68bb3d4b.md",
-          "sha": "928fd90714ae53f65916b840203da9662b322200",
-          "tree_sha": "0b281b7d801f68885e2d5ac14488e4170bf300df"
+          "observed_blob_sha": "6bcd507e077528bc40e3ad949f2ae5c42f0a5948",
+          "observed_commit_sha": "1b73a9375bbed05b94b26ba5257190504c17ecea",
+          "observed_tree_sha": "1a564527564dde00fe64b1e8c221e5d42a182c77",
+          "output": "current/complex-agent-systems/moonshotai_kimi_code/docs__en__reference__tools.md__6bcd507e0775__1b73a9375bbe.md",
+          "sha": "6bcd507e077528bc40e3ad949f2ae5c42f0a5948",
+          "tree_sha": "1a564527564dde00fe64b1e8c221e5d42a182c77"
         },
         "docs/en/release-notes/changelog.md": {
           "blob_sha": "22d5a6dd95f047130155b0f769d36d734eee955b",
@@ -176,7 +176,7 @@
           "tree_sha": "0b281b7d801f68885e2d5ac14488e4170bf300df"
         }
       },
-      "last_checked_at": "2026-12-24T02:17:02.327898+00:00"
+      "last_checked_at": "2026-12-25T02:12:44.981510+00:00"
     },
     "NousResearch/hermes-agent": {
       "documents": {
@@ -210,19 +210,19 @@
           "tree_sha": "167cbf21536568aa81d5a77f5501cde416ce1785"
         },
         "README.md": {
-          "blob_sha": "a43cf4c25d70f1beb4bd7dd36ce4656d2586e000",
-          "commit_sha": "c7815b7b0e35dc63bbd06a5812d14b1ff29e4a3b",
-          "content_hash": "1d2e3b569fcf541962218dfeea0734366a5b32217740e95e41ddce4f4291fce6",
+          "blob_sha": "c07b80b342e6c4ded987658b8215054eb04a4ea7",
+          "commit_sha": "b2060e86e57121885dd2564b2a52a48d89a25427",
+          "content_hash": "62531bb4686ae538a51b019dfb84f6faa71225b732616f8545b979d47050305c",
           "entity_id": "external_doc_openhands_openhands_readme_md",
-          "observed_blob_sha": "a43cf4c25d70f1beb4bd7dd36ce4656d2586e000",
-          "observed_commit_sha": "c7815b7b0e35dc63bbd06a5812d14b1ff29e4a3b",
-          "observed_tree_sha": "0c4985553d3fda5b1997b7b2bf76eb80dfdb6281",
-          "output": "current/complex-agent-systems/openhands_openhands/README.md__a43cf4c25d70__c7815b7b0e35.md",
-          "sha": "a43cf4c25d70f1beb4bd7dd36ce4656d2586e000",
-          "tree_sha": "0c4985553d3fda5b1997b7b2bf76eb80dfdb6281"
+          "observed_blob_sha": "c07b80b342e6c4ded987658b8215054eb04a4ea7",
+          "observed_commit_sha": "b2060e86e57121885dd2564b2a52a48d89a25427",
+          "observed_tree_sha": "883bea81eb9afbedcb32a3847d0f8ca943aee122",
+          "output": "current/complex-agent-systems/openhands_openhands/README.md__c07b80b342e6__b2060e86e571.md",
+          "sha": "c07b80b342e6c4ded987658b8215054eb04a4ea7",
+          "tree_sha": "883bea81eb9afbedcb32a3847d0f8ca943aee122"
         }
       },
-      "last_checked_at": "2026-12-24T02:16:44.187834+00:00"
+      "last_checked_at": "2026-12-25T02:12:26.135646+00:00"
     },
     "agentuniverse-ai/agentUniverse": {
       "documents": {
@@ -350,19 +350,19 @@
           "tree_sha": "7f3467cfa593109c6a143ff97c9e39347654908c"
         },
         "README.md": {
-          "blob_sha": "d50e7e0fbf52bfd21257540de12c032f49c983b1",
-          "commit_sha": "4fb41f6f7f7fbd218f423d07ad11091bb36e62dc",
-          "content_hash": "4cd353efe45825f812c620a3aae60ddb758948b6369089c86f651a5aecd4ad6e",
+          "blob_sha": "c67f861b90018cc03d2d313897b83acd0e3e6892",
+          "commit_sha": "3dcc0ba7fc70d5013f823105c107b1288e794bc4",
+          "content_hash": "3a1acdac88be5363248f792c43416c1c2e20023bb0aa6a7ddfd3b77cee41a76e",
           "entity_id": "external_doc_bytedance_deer_flow_readme_md",
-          "observed_blob_sha": "d50e7e0fbf52bfd21257540de12c032f49c983b1",
-          "observed_commit_sha": "4fb41f6f7f7fbd218f423d07ad11091bb36e62dc",
-          "observed_tree_sha": "23b07c2742f1639159752385add52021e8e69e24",
-          "output": "current/complex-agent-systems/bytedance_deer_flow/README.md__d50e7e0fbf52__4fb41f6f7f7f.md",
-          "sha": "d50e7e0fbf52bfd21257540de12c032f49c983b1",
-          "tree_sha": "23b07c2742f1639159752385add52021e8e69e24"
+          "observed_blob_sha": "c67f861b90018cc03d2d313897b83acd0e3e6892",
+          "observed_commit_sha": "3dcc0ba7fc70d5013f823105c107b1288e794bc4",
+          "observed_tree_sha": "c243ad7f633f90b50266e6effde9d66b4b651523",
+          "output": "current/complex-agent-systems/bytedance_deer_flow/README.md__c67f861b9001__3dcc0ba7fc70.md",
+          "sha": "c67f861b90018cc03d2d313897b83acd0e3e6892",
+          "tree_sha": "c243ad7f633f90b50266e6effde9d66b4b651523"
         }
       },
-      "last_checked_at": "2026-12-23T01:58:42.657659+00:00"
+      "last_checked_at": "2026-12-25T02:12:37.599704+00:00"
     },
     "coze-dev/coze-studio": {
       "documents": {
