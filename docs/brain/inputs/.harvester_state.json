@@ -140,16 +140,16 @@
           "tree_sha": "3df42e0b250dd2ad99d40c55990140c562d7a8c4"
         },
         "docs/en/reference/kimi-acp.md": {
-          "blob_sha": "47b30efcac527c4a5fdae631f7c8c3f82fc1a669",
-          "commit_sha": "1b73a9375bbed05b94b26ba5257190504c17ecea",
-          "content_hash": "fadf2f26f5443dc2e11c79791b968767080325b761c919c692850ea2f6059620",
+          "blob_sha": "2e0b9e17b232b0cab9cac64c5646b0c029fff537",
+          "commit_sha": "be117e0749991bbda08cd27f0ea8cb9b3916b32b",
+          "content_hash": "cea130eafd8660d7b9d89c5a9ffae76c4a38289b0ad013c827174000c3c5d916",
           "entity_id": "external_doc_moonshotai_kimi_code_docs_en_reference_kimi_acp_md",
-          "observed_blob_sha": "47b30efcac527c4a5fdae631f7c8c3f82fc1a669",
-          "observed_commit_sha": "1b73a9375bbed05b94b26ba5257190504c17ecea",
-          "observed_tree_sha": "1a564527564dde00fe64b1e8c221e5d42a182c77",
-          "output": "current/complex-agent-systems/moonshotai_kimi_code/docs__en__reference__kimi-acp.md__47b30efcac52__1b73a9375bbe.md",
-          "sha": "47b30efcac527c4a5fdae631f7c8c3f82fc1a669",
-          "tree_sha": "1a564527564dde00fe64b1e8c221e5d42a182c77"
+          "observed_blob_sha": "2e0b9e17b232b0cab9cac64c5646b0c029fff537",
+          "observed_commit_sha": "be117e0749991bbda08cd27f0ea8cb9b3916b32b",
+          "observed_tree_sha": "4cc8416f85f287eb0c497e59bf3a1611ae240e8c",
+          "output": "current/complex-agent-systems/moonshotai_kimi_code/docs__en__reference__kimi-acp.md__2e0b9e17b232__be117e074999.md",
+          "sha": "2e0b9e17b232b0cab9cac64c5646b0c029fff537",
+          "tree_sha": "4cc8416f85f287eb0c497e59bf3a1611ae240e8c"
         },
         "docs/en/reference/tools.md": {
           "blob_sha": "6bcd507e077528bc40e3ad949f2ae5c42f0a5948",
@@ -176,7 +176,7 @@
           "tree_sha": "0b281b7d801f68885e2d5ac14488e4170bf300df"
         }
       },
-      "last_checked_at": "2026-12-25T02:12:44.981510+00:00"
+      "last_checked_at": "2026-12-26T02:03:48.036919+00:00"
     },
     "NousResearch/hermes-agent": {
       "documents": {
@@ -321,19 +321,19 @@
     "browser-use/browser-use": {
       "documents": {
         "README.md": {
-          "blob_sha": "1249d334774f17a6d3be233b8341a0f683b0d4a0",
-          "commit_sha": "8ced75f8f0816c9ffdada6ac51840b038bc2d0b2",
-          "content_hash": "84dbebbae7b5ff4899597fe1a5c901dda2f122662655fdf3b27acf075b1d5566",
+          "blob_sha": "0893ef8c9f93e413d8338107cd8a77a6f0864162",
+          "commit_sha": "9eee74e3a830a59669f2e5a0cb1212a02389196d",
+          "content_hash": "c091b7523c1e891e39de2ab2dbccefe100bf9bd2e0ebd6d38c8ac6673a656e95",
           "entity_id": "external_doc_browser_use_browser_use_readme_md",
-          "observed_blob_sha": "1249d334774f17a6d3be233b8341a0f683b0d4a0",
-          "observed_commit_sha": "8ced75f8f0816c9ffdada6ac51840b038bc2d0b2",
-          "observed_tree_sha": "3288cdd7d1584001513dee389ec2f6754e58afd6",
-          "output": "current/complex-agent-systems/browser_use_browser_use/README.md__1249d334774f__8ced75f8f081.md",
-          "sha": "1249d334774f17a6d3be233b8341a0f683b0d4a0",
-          "tree_sha": "3288cdd7d1584001513dee389ec2f6754e58afd6"
+          "observed_blob_sha": "0893ef8c9f93e413d8338107cd8a77a6f0864162",
+          "observed_commit_sha": "9eee74e3a830a59669f2e5a0cb1212a02389196d",
+          "observed_tree_sha": "d967ff6aef06cc3cafd559b8501b5f8a3bb15bac",
+          "output": "current/complex-agent-systems/browser_use_browser_use/README.md__0893ef8c9f93__9eee74e3a830.md",
+          "sha": "0893ef8c9f93e413d8338107cd8a77a6f0864162",
+          "tree_sha": "d967ff6aef06cc3cafd559b8501b5f8a3bb15bac"
         }
       },
-      "last_checked_at": "2026-12-09T06:29:16.028121+00:00"
+      "last_checked_at": "2026-12-26T02:03:27.315782+00:00"
     },
     "bytedance/deer-flow": {
       "documents": {
